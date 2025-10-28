@@ -1,0 +1,8 @@
+  "name": "Nintendo Land - Main Theme (Day) [Remix]",
+  "description": "https://www.youtube.com/watch?v=SLyR3icp6zI&list=RDSLyR3icp6zI&start_radio=1",
+  "author": "dinklewinkle48",
+  "version": "v1.0",
+  "manifest_version": 2,
+  "music": True,
+  "ignore": [],
+  "mappings": {}
